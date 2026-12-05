@@ -39,7 +39,7 @@ I'm a student passionate about Artificial Intelligence, Machine Learning, and So
 
 ---
 
-### ⭐ My Featured Projects
+### ⭐ My Top Projects
 
 **1.  AI-Powered Farmer Assistant — Actively in Development**
 
