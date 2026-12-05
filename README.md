@@ -46,7 +46,8 @@ I'm a student passionate about Artificial Intelligence, Machine Learning, and So
 An AI-powered agricultural advisory system designed to help farmers access useful information and insights through intelligent assistance.
 
 Currently developing features involving agricultural advisory, market information integration, and AI-powered recommendations.
-[View Repository](https://github.com/Malaravan17/AI-powered-Farmer-Assistant.git)
+
+[View Repository](https://github.com/Malaravan17/AI-powered-Farmer-Assistant)
 
 **2. Smart Canteen — Canteen Management System**
 
@@ -70,11 +71,7 @@ A full-stack application built with React and FastAPI, featuring menu management
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Malaravan17&theme=tokyonight&hide_border=true)
 
-### 📈 Contribution Activity
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Malaravan17&theme=tokyo-night&hide_border=true)
-
----
 
 ### 🤝 Let's Connect
 
