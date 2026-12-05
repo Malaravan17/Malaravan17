@@ -1,6 +1,6 @@
-# Hey there! 👋 I'm Malaravan
+# Hello there! I'm Malaravan
 
-### Aspiring AI/ML Engineer | Building Practical AI Solutions | Aspiring Backend Developer
+### AI/ML Engineer | Building Practical AI Solutions | Backend Developer
 
 I'm a student passionate about Artificial Intelligence, Machine Learning, and Software Development. I enjoy turning ideas into practical applications and continuously improving my problem-solving skills.
 
@@ -11,7 +11,7 @@ I'm a student passionate about Artificial Intelligence, Machine Learning, and So
 
 ---
 
-### 🛠️ Technologies & Tools
+### Technologies & Tools
 
 **Programming Languages**
 
@@ -39,7 +39,7 @@ I'm a student passionate about Artificial Intelligence, Machine Learning, and So
 
 ---
 
-### ⭐ My Top Projects
+### My Top Projects
 
 **1.  AI-Powered Farmer Assistant — Actively in Development**
 
@@ -57,7 +57,7 @@ A full-stack application built with React and FastAPI, featuring menu management
 
 
 
-### 🧠 LeetCode Statistics
+### LeetCode Statistics
 
 <p align="center">
   <a href="https://leetcode.com/u/MalaravanE/">
