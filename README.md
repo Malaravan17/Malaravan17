@@ -4,6 +4,8 @@
 
 I'm a student passionate about Artificial Intelligence, Machine Learning, and Software Development. I enjoy turning ideas into practical applications and continuously improving my problem-solving skills.
 
+🌐 **[Visit My Portfolio](https://d1q2qyitbpxk2p.cloudfront.net)**
+
 - 🔭 Working on AI-powered applications and backend systems
 - 🌱 Learning Data Structures & Algorithms, System Design, and advanced AI concepts
 - 💡 Interested in Machine Learning, RAG, and scalable backend development
@@ -41,7 +43,7 @@ I'm a student passionate about Artificial Intelligence, Machine Learning, and So
 
 ### My Top Projects
 
-**1.  AI-Powered Farmer Assistant — Actively in Development**
+**1. AI-Powered Farmer Assistant — Actively in Development**
 
 An AI-powered agricultural advisory system designed to help farmers access useful information and insights through intelligent assistance.
 
@@ -54,8 +56,6 @@ Currently developing features involving agricultural advisory, market informatio
 A full-stack application built with React and FastAPI, featuring menu management, ordering, order tracking, inventory management, and an AI-powered assistant.
 
 [View Repository](https://github.com/Malaravan17/Canteen-queue-management)
-
-
 
 ### LeetCode Statistics
 
@@ -71,10 +71,11 @@ A full-stack application built with React and FastAPI, featuring menu management
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Malaravan17&theme=tokyonight&hide_border=true)
 
-
-
 ### 🤝 Let's Connect
 
+- Portfolio: [Visit My Website](https://d1q2qyitbpxk2p.cloudfront.net)
 - GitHub: [@Malaravan17](https://github.com/Malaravan17)
+- LinkedIn: Add your LinkedIn profile URL here
+- LeetCode: [MalaravanE](https://leetcode.com/u/MalaravanE/)
 
 *Higher. Further. Faster.*
