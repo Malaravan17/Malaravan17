@@ -75,7 +75,7 @@ A full-stack application built with React and FastAPI, featuring menu management
 
 - Portfolio: [Visit My Website](https://d1q2qyitbpxk2p.cloudfront.net)
 - GitHub: [@Malaravan17](https://github.com/Malaravan17)
-- LinkedIn: Add your LinkedIn profile URL here
+- LinkedIn: [Malaravan E](https://www.linkedin.com/in/malaravan-e/)
 - LeetCode: [MalaravanE](https://leetcode.com/u/MalaravanE/)
 
 *Higher. Further. Faster.*
