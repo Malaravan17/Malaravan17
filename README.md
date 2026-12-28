@@ -69,7 +69,7 @@ A full-stack application built with React and FastAPI, featuring menu management
 
 ### ⚡ Contribution Streak
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Malaravan17&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=Malaravan17&theme=tokyonight&hide_border=true&timezone=Asia%2FKolkata)
 
 ### 🤝 Let's Connect
 
